@@ -1,0 +1,8 @@
+{
+  "name": "БудМонтаж AI — Спільна пошта",
+  "description": "Внутрішній ШІ-дешборд для управління спільною поштою будівельно-монтажної компанії (AI Shared Inbox) з інтеграцією Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
